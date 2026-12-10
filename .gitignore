@@ -1,0 +1,6 @@
+git
+*.exe
+*.o
+*.obj
+*.out
+tempCodeRunnerFile.cpp
