@@ -1,2 +1,1 @@
-# C-
-Daily practice 
+this is all C++ program
